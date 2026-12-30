@@ -1,0 +1,10 @@
+{
+  "name": "reel-maker",
+  "version": "1.0.0",
+  "description": "Script, character, animation, sound, checks and posting for vertical 3D reels of 50 seconds or less.",
+  "author": { "name": "Suraj Sharma", "url": "https://github.com/Suraj64x" },
+  "homepage": "https://github.com/Suraj64x/reel-maker",
+  "repository": "https://github.com/Suraj64x/reel-maker",
+  "license": "MIT",
+  "keywords": ["reels", "shorts", "3d-animation", "threejs", "video"]
+}

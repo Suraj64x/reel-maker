@@ -1,0 +1,12 @@
+{
+  "name": "reel-maker",
+  "description": "Make short 3D character reels in code with Claude Code.",
+  "owner": { "name": "Suraj Sharma" },
+  "plugins": [
+    {
+      "name": "reel-maker",
+      "source": "./",
+      "description": "Script, character, animation, sound, checks and posting for vertical 3D reels of 50 seconds or less."
+    }
+  ]
+}
