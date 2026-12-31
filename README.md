@@ -7,10 +7,23 @@
 <p align="center"><b>🎬 One sentence in. A 3D reel out.</b><br>A free skill for Claude Code that makes vertical, Roblox style 3D shorts in code.<br>No Blender, no editing app, no AI video generator.</p>
 
 <p align="center">
-  <a href="https://github.com/Suraj64x/reel-maker/releases/latest/download/reel-maker.zip"><img src="https://img.shields.io/badge/Download-reel--maker.zip-5b8cff?style=for-the-badge&labelColor=0b0e17" alt="Download reel-maker.zip"></a>
-  <img src="https://img.shields.io/badge/For-Claude%20Code-26345c?style=for-the-badge&labelColor=0b0e17" alt="For Claude Code">
-  <img src="https://img.shields.io/badge/Video-1080%20x%201920-26345c?style=for-the-badge&labelColor=0b0e17" alt="1080 by 1920 video">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-26345c?style=for-the-badge&labelColor=0b0e17" alt="MIT license"></a>
+  <a href="https://github.com/Suraj64x/reel-maker/releases/latest/download/reel-maker.zip"><img src="https://img.shields.io/badge/Download-reel--maker.zip-5b8cff?style=for-the-badge&labelColor=1b2340" alt="Download reel-maker.zip"></a>
+  <img src="https://img.shields.io/badge/Price-Free-7c6cf2?style=for-the-badge&labelColor=1b2340" alt="Free">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-7c6cf2?style=for-the-badge&labelColor=1b2340" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://claude.com/product/claude-code"><img src="https://img.shields.io/badge/Claude%20Code-1b2340?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code"></a>
+  <a href="https://threejs.org"><img src="https://img.shields.io/badge/three.js-1b2340?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three.js"></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-1b2340?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"></a>
+  <a href="https://ffmpeg.org"><img src="https://img.shields.io/badge/FFmpeg-1b2340?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"></a>
+  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-1b2340?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/YouTube%20Shorts-26345c?style=for-the-badge&logo=youtubeshorts&logoColor=white" alt="Made for YouTube Shorts">
+  <img src="https://img.shields.io/badge/Instagram%20Reels-26345c?style=for-the-badge&logo=instagram&logoColor=white" alt="Made for Instagram Reels">
+  <img src="https://img.shields.io/badge/TikTok-26345c?style=for-the-badge&logo=tiktok&logoColor=white" alt="Made for TikTok">
 </p>
 
 ## 🚀 Get started
