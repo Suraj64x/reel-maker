@@ -8,7 +8,7 @@ const HELP = `
   node make.mjs character <name>      every side and every face of characters/<name>.json, next to its picture
   node make.mjs still 2.5,7           full pictures at these seconds
   node make.mjs sheet [from] [to]     the whole reel on one picture, two frames a second
-  node make.mjs voices renn take.wav  cuts one long recording of renn into audio/line-1.wav, line-4.wav ...
+  node make.mjs voices milo take.wav  cuts one long recording of milo into audio/line-1.wav, line-4.wav ...
   node make.mjs sound                 voices, effects and music on one track
   node make.mjs draft                 small and quick video
   node make.mjs final                 1080 x 1920, 30 frames a second
