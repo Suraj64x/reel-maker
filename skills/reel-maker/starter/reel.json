@@ -1,0 +1,39 @@
+{
+  "title": "Don't blink",
+  "place": "town",
+  "time": "night",
+  "cast": { "milo": { "voice": "am_puck", "speed": 1.05 }, "nyx": { "voice": "af_bella", "speed": 1.0 } },
+  "lines": [
+    { "who": "milo", "at": 0.2, "say": "Nobody has ever beaten me at this.", "big": "ever" },
+    { "who": "nyx", "at": 2.3, "say": "First one to blink loses.", "big": "blink" },
+    { "who": "milo", "at": 4.15, "say": "Easy.", "big": "easy" },
+    { "who": "nyx", "at": 6.85, "say": "Your eye is twitching.", "big": "twitching" },
+    { "who": "milo", "at": 8.45, "say": "That is the wind.", "big": "wind" },
+    { "who": "nyx", "at": 9.9, "say": "What wind?", "big": "what" },
+    { "who": "nyx", "at": 13.0, "say": "That wind.", "big": "that" },
+    { "who": "milo", "at": 14.5, "say": "Still not blinking!", "big": "still" },
+    { "who": "nyx", "at": 16.2, "say": "I closed my eyes a minute ago.", "big": "minute" }
+  ],
+  "shots": [
+    { "from": 0, "to": 2.15, "view": "low", "on": "milo", "move": "push", "people": { "milo": { "at": [-2.4, 0], "face": "nyx", "act": "arms-crossed", "mood": "cocky", "aura": 1 }, "nyx": { "at": [2.4, 0], "face": "milo", "act": "stand", "mood": "bored" } } },
+    { "from": 2.15, "to": 4.0, "view": "over", "on": "nyx", "move": "crash", "people": { "nyx": { "act": "pockets", "mood": "cold", "aura": 0.9 } } },
+    { "from": 4.0, "to": 5.1, "view": "face", "on": "milo", "people": { "milo": { "mood": [[0, "relaxed"], [0.5, "cocky"]] } } },
+    { "from": 5.1, "to": 6.5, "view": "two", "move": "push", "people": { "milo": { "act": "guard", "aura": [1, 1.4] }, "nyx": { "aura": [0.9, 1.4] } } },
+    { "from": 6.5, "to": 8.2, "view": "eyes", "on": "milo", "noBlink": true, "people": { "milo": { "mood": "fear" } } },
+    { "from": 8.2, "to": 9.7, "view": "medium", "on": "milo", "angle": -20, "people": { "milo": { "act": "shrug", "mood": "regret" } } },
+    { "from": 9.7, "to": 10.9, "view": "face", "on": "nyx", "move": "push", "people": { "nyx": { "mood": "cold", "act": "stand" } } },
+    { "from": 10.9, "to": 12.7, "view": "two", "move": "orbit", "people": { "nyx": { "act": [[0, "raise-hand"], [0.5, "point"]], "aura": 1.4 }, "milo": { "act": [[0, "stand"], [0.7, "hit"]], "mood": "shock", "to": [-3.6, 0] } } },
+    { "from": 12.7, "to": 14.1, "view": "low", "on": "nyx", "people": { "nyx": { "act": "arms-crossed", "mood": "cocky" } } },
+    { "from": 14.1, "to": 15.9, "view": "medium", "on": "milo", "move": "crash", "noBlink": true, "people": { "milo": { "act": "fall", "mood": "fear", "y": 4, "toY": 1, "aura": 0.3 } } },
+    { "from": 15.9, "to": 18.4, "view": "face", "on": "nyx", "move": "push", "people": { "nyx": { "mood": "closed", "act": "pockets" } } },
+    { "from": 18.4, "to": 19.8, "view": "wide", "on": "milo", "zoom": 1.5, "move": "pull", "people": { "milo": { "at": [-2.4, 0], "y": 0, "act": "lie", "mood": "regret", "aura": 0 } } }
+  ],
+  "fx": [
+    { "at": 2.15, "what": "flash" }, { "at": 2.15, "what": "ring", "on": "nyx", "color": "#9b7bff" }, { "at": 2.15, "what": "dust", "on": "nyx" },
+    { "at": 5.1, "what": "cracks", "on": [0, 0], "color": "#cfe0ff" }, { "at": 5.6, "what": "lightning", "on": [0, -2] },
+    { "at": 10.0, "what": "rise", "volume": 0.6 },
+    { "at": 11.5, "what": "speed" }, { "at": 11.6, "what": "ring", "on": "milo", "color": "#9b7bff", "size": 1.2 }, { "at": 11.6, "what": "debris", "on": "milo" }, { "at": 11.6, "what": "sparks", "on": "milo", "color": "#b9a6ff" },
+    { "at": 14.1, "what": "speed", "length": 1.8 }, { "at": 18.0, "what": "ding", "volume": 0.6 }, { "at": 18.45, "what": "dust", "on": "milo", "sound": "boom", "volume": 0.5 }
+  ],
+  "quiet": [[17.9, 18.4]]
+}
