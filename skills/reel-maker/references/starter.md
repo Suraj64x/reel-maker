@@ -60,7 +60,7 @@ A crowd is two to four more people in `cast`, standing at about `[-5, -6]` to `[
 `move`: push, pull, crash, orbit, rise, drop, tilt-up, still. Extra: `angle` (degrees around the person), `zoom`, `roll`, `noBlink`, `together` (do not hide the other person),
 `light` (1 is normal, 0.35 is a dark sky; `[1, 0.4]` gets dark during the shot, and it stays until you change it). Glow looks strongest when the place is dark.
 
-`fx`: flash, ring, dust, sparks, cracks, debris, stones (they rise and float; set `length`), pillar (light shooting up around a person), lightning, speed, shake, and sound only: whoosh, rise, ding, boom. Each has its own sound; `"sound": null` keeps it quiet.
+`fx`: flash, ring, dust, sparks, cracks, debris, stones (they rise and float; set `length`), pillar (light shooting up around a person), lightning, speed, shake, and sound only: whoosh, rise, ding, boom. Each has its own sound, all about equally loud and below the voices; `"sound": null` keeps it quiet. A `rise` that starts 1.2 seconds before a big moment leads into it.
 
 ## Voices
 The voice decides if people stay. From best to quickest:
