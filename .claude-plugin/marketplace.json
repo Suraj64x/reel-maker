@@ -6,7 +6,7 @@
     {
       "name": "reel-maker",
       "source": "./",
-      "description": "Script, character, animation, sound, checks and posting for vertical 3D reels of 50 seconds or less."
+      "description": "Turn an idea and a picture of your character into a vertical 3D reel of 50 seconds or less: script, character, animation, sound, checks and posting."
     }
   ]
 }

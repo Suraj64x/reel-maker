@@ -1,7 +1,7 @@
 {
   "name": "reel-maker",
-  "version": "1.0.0",
-  "description": "Script, character, animation, sound, checks and posting for vertical 3D reels of 50 seconds or less.",
+  "version": "1.1.0",
+  "description": "Turn an idea and a picture of your character into a vertical 3D reel of 50 seconds or less: script, character, animation, sound, checks and posting.",
   "author": { "name": "Suraj Sharma", "url": "https://github.com/Suraj64x" },
   "homepage": "https://github.com/Suraj64x/reel-maker",
   "repository": "https://github.com/Suraj64x/reel-maker",
