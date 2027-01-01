@@ -1,7 +1,7 @@
 {
   "name": "reel-maker",
   "description": "Make short 3D character reels in code with Claude Code.",
-  "owner": { "name": "Suraj Sharma" },
+  "owner": { "name": "SMOWKiE" },
   "plugins": [
     {
       "name": "reel-maker",
