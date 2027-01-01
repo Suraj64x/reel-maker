@@ -242,7 +242,7 @@ It checks what's missing and asks before it installs anything.
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 Suraj Sharma. Use the skill, change it and share it, for free or for paid work. The reels you make with it are yours.
+[MIT](LICENSE) © 2026 SMOWKiE. Use the skill, change it and share it, for free or for paid work. The reels you make with it are yours.
 
 Milo and Nyx, the two sample heroes, are free to use too. Smokie and Noodle, who are shown in the other pictures, aren't part of the license.
 
