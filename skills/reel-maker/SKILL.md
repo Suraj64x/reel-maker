@@ -37,20 +37,21 @@ that reads at thumbnail size. Give the other speakers different hair, hats and g
 differences, and only then show it, together with one still of the place. Wait for the OK.
 
 ## 3. Voices and timing
-Make the voices before the final timing. Use the user's recordings, or `voice.py` (free, on their computer). Give each character one voice. The script prints
-how long every line is: move the `at` times so lines do not overlap, and leave about half a second of silence before the biggest moment.
-You cannot hear: ask the user to listen once.
+Make the voices before the final timing. Good voices matter more than good pictures: read "Voices" in `references/starter.md` and offer the user their own recording, Google AI Studio (free) or
+`voice.py` (free, on their computer, flatter). Write out the lines per character with one sentence on how they speak, ready to paste. Give each character one voice. Then move the `at` times so lines
+do not overlap, and leave about half a second of silence before the biggest moment. If you can open audio files, listen to every line and say which one sounds wrong. If not, ask the user to listen once.
 
 ## 4. Rough pass
 Read `references/shots.md`. Write the shots and effects in `reel.json`, run `check`, then `sheet`, and look at every picture on it. Look again at each
-moment around the hits with `sheet <from> <to>`. Name the five weakest moments yourself and fix them. Then make the `draft` video, show it with your list, and wait for the OK.
+moment around the hits with `sheet <from> <to>`. Name the five weakest moments yourself and fix them. Then make the `draft` video. If you can open video files (Gemini can), watch it from start to end like a bored stranger, and write down the second you would scroll away, every line you cannot hear and every
+effect that is too loud. Fix those, show the draft with your list, and wait for the OK.
 
 ## 5. Finish
 Fix the weak moments one at a time. For each fix, say the cause in one sentence, change only that shot and show the same frames
 again. Then add titles and sound:
 - Captions: the starter shows two to four words at a time, with one big word per line in the speaker's colour. Pick the `big` word that carries the joke or the threat. Change their look in `src/titles.js`. Keep them between 12% and 80%
   of the height, off the mouths and out of the right-hand 15%, where the apps put buttons.
-- Sound: keep only effects that tell the story. Lower the music under every line. Go silent just before the biggest moment.
+- Sound: keep only effects that tell the story, one per moment. Voices first, music second, effects last. Go silent just before the biggest moment.
 - Music: the built-in beat is made in code. Or use a track the user has the right to use. Never take it from another video.
 - Run one render at a time. Two at once can freeze a weak computer.
 

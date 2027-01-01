@@ -136,21 +136,42 @@ invent: a staring contest in the town at night that gets way too serious, with a
 last line. Show me the script first.
 ```
 
-**3. Make it better.**
+**3. Get real voices, free.**
+
+```text
+List the lines of each character, each on its own line with <long pause> between them,
+and one sentence on how that character speaks. I will make the voices in Google AI Studio.
+```
+
+Paste each list into [Google AI Studio](https://aistudio.google.com/generate-speech), pick a voice, download the file into `my-reel`, then:
+
+```text
+Cut milo.wav and nyx.wav into their lines with make.mjs voices, fit the times to them,
+build the whole reel, and make the draft video.
+```
+
+**4. Make it better.**
 
 ```text
 Look at every picture on the contact sheet. Name the five weakest moments and say why.
 Fix them one at a time, and show me the same moment before and after.
 ```
 
-**4. Make a hit land.**
+**5. Let it watch its own video.** Gemini in Antigravity can open videos, with sound.
+
+```text
+Watch out/draft.mp4 from start to end like a bored stranger. Tell me the second you would
+scroll away, every line you cannot hear, and every effect that is too loud. Fix those.
+```
+
+**6. Make a hit land.**
 
 ```text
 The hit at second 12 feels weak. Make the silence before it longer, the touch smaller,
 and the person who gets hit fly further. Then show me every moment around it.
 ```
 
-**5. Clean captions.**
+**7. Clean captions.**
 
 ```text
 Show two to four words at a time in the bottom third, never over a mouth. White letters
@@ -166,7 +187,7 @@ It works through these in order, and stops for your OK at every ✋.
 |---|---|
 | 📝 **Script** ✋ | Every second, speaker, line and shot in one table |
 | 😐 **Character and place** ✋ | A hero you can reuse, with a face made of numbers |
-| 🎙️ **Voices** | The start of every word, so the mouths match |
+| 🎙️ **Voices** | Every line as its own file, and mouths that move with it |
 | 🎞️ **Rough pass** ✋ | The whole reel at low quality, on one sheet |
 | ✨ **Finish** | The weak shots fixed, then titles, sound and music |
 | ✅ **Checks** | Length, loudness, words and titles, on the finished file |
@@ -186,7 +207,7 @@ This is a whole reel on one sheet. Your AI checks a sheet like this, names the f
 skills/reel-maker/
 ├── SKILL.md            the steps, the rules and the final checks
 ├── references/
-│   ├── script.md       five parts of a strong idea, and a 45-second plan
+│   ├── script.md       five parts of a strong idea, plans for 20, 30 and 45 seconds
 │   ├── character.md    from your picture to a 3D character
 │   ├── starter.md      every move, face, camera and effect you can use
 │   ├── acting.md       eight expressions as numbers
@@ -208,7 +229,7 @@ node make.mjs draft
 
 - **Google Antigravity**, which has a [free plan](https://antigravity.google/docs/plans) with a weekly limit, or **Claude Code**, which comes with Claude's [paid plans](https://claude.com/pricing)
 - **Node.js, Google Chrome and FFmpeg**
-- **A voice**: your own recordings, or Kokoro, which is free and runs on your computer with Python
+- **Voices**: your own recordings, [Google AI Studio](https://aistudio.google.com/generate-speech) with a free Google account, or Kokoro, which runs on your computer with Python
 
 It checks what's missing and asks before it installs anything.
 
