@@ -26,7 +26,7 @@ Copy the sample and change it. Times are seconds from the start.
 - `lines`: `who`, `at`, `say` (nine words at most), `big` (the one word of the line shown large). Count on about a third of a second per word until the voices exist
 - `shots`: one after another with no gaps. `from`, `to`, `view`, `on` (who we look at), `move`, `people`
 - `fx`: `at`, `what`, `on` (a name or `[x, z]`), `color`, `size` (1 is normal), `length` in seconds, `volume` (1 is normal)
-- `quiet`: `[[from, to]]`, the music stops there. `beat`: speed of the built-in beat, 0 for none. Or save your own as `audio/music.mp3`;
+- `quiet`: `[[from, to]]`, the music stops there and effects do not ring into it. `beat`: speed of the built-in beat, 0 for none. Or save your own as `audio/music.mp3`;
   `musicFrom` is the second of the song where the reel starts
 - `musicVolume`, `fxVolume`: 1 is normal. Voices always come first: music and effects get quieter while somebody talks
 
