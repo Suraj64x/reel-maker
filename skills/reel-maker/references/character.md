@@ -42,19 +42,20 @@ A whole character is one file like this one. Leave out what the character does n
 | Setting | Values |
 |---|---|
 | `skin`, `hands`, `belt`, `straps`, `bag` | a colour. `hands` only for gloves. `straps` are two thigh straps with a pouch. `bag` hangs at the right hip with a strap across the body |
-| `hair.style` | none, short, spiky, bowl, curtain, swept, long, ponytail, twintails, buns, curly |
+| `hair.style` | none, short, spiky, bowl, curtain, swept, slick (combed back in one piece), long, ponytail, twintails, buns, curly |
 | `hair.fringe` | straight, short, spiky, split, side, up, none. Each style has its own if you leave it out |
 | `hair.color`, `hair.tip`, `hair.tie` | main colour, second colour, hair band |
 | `hair.length`, `hair.volume` | 0 to 1 |
 | `face.eyes`, `face.brows`, `face.blush` | colours |
 | `face.eyeShape` | round, sleepy, sharp, dots |
 | `face.lashes`, `face.freckles` | true |
-| `top` | `color`, `pattern` (knit, stripes, check, denim). `sleeves`, `cuffs`, `hem` and `jacket` are colours. `short`: true for a T-shirt or **rolled-up sleeves**, so the forearms are skin (`cuffs` then become the roll at the elbow). `logo` (one or two letters) and `logoColor` |
-| `scarf` | a colour, or `{ "color": "#...", "tail": false }` |
+| `top` | `color`, `pattern` (knit, stripes, check, denim). `sleeves`, `cuffs`, `hem` and `jacket` are colours. `puffy`: true for big soft sleeves. `short`: true for a T-shirt or **rolled-up sleeves**, so the forearms are skin (`cuffs` then become the roll at the elbow). `logo` (one or two letters) and `logoColor` |
+| `size` | 1 is a grown-up, 0.75 a child. From 0.5 to 1.4 |
+| `scarf` | a colour, or `{ "color": "#...", "tail": false }`. `"point": true` makes it a kerchief with a point on the chest, `knot` is the colour of a small knot |
 | `hood` | a colour: a hood lying on the shoulders |
 | `bottom` | `color`, `pattern`, `short`: true |
 | `shoes` | `color`, `sole`, `boots`: true, `fur` (a colour) |
-| `hat.style` | none, cap, beanie, beret, newsboy (a soft cap with a small brim), crown, headphones, horns, cat-ears, halo, with `color`, `trim`, and `pompom` for a beanie |
+| `hat.style` | none, cap, beanie, beret, newsboy (a soft cap with a small brim), headband, crown, headphones, horns, cat-ears, halo, with `color`, `trim`, and `pompom` for a beanie |
 | `aura` | the colour of the glow and of the character's captions |
 
 ## Anything else: `extras`
@@ -65,9 +66,13 @@ Small shapes stuck to a body part. This is how wings, earrings, a sword, a badge
 - `shape`: box, ball, stick, cone, ring, wing, sign (flat, shows `text`)
 - `on`: head, body, left-hand, right-hand, left-arm, right-arm, left-leg, right-leg, ground
 - `at`: right, up, forward from the middle of that part. `turn`: degrees. `both`: true adds the mirrored one
-- `metal`: 0 to 1. `glow`: 1 or more makes it shine
+- `metal`: 0 to 1. `glow`: 1 or more makes it shine. `pattern`: knit, stripes, check, denim
+- `name`: a name for a part that a reel can show or hide, like `"wheat"` or `"sword"`. Several shapes can share one name. `"hidden": true` if it starts out of sight.
+  Build a thing twice, once in the mouth and once in the hand, and it can change hands in a cut
 - Sizes to measure against: the head is 1.5 wide, 1.4 high and 1.4 deep, with its middle at 0, 0, 0. The body is 2 wide, 2 high and 1 deep, and
-  its 0, 0, 0 is the bottom middle. A hand's 0, 0, 0 is its palm
+  its 0, 0, 0 is the bottom middle. A hand's 0, 0, 0 is its palm.
+  With the arm hanging down, up is the second number. With `hand-out` (the left arm) the arm points forward and up is the
+  third number, so a thing that is held out and has to stand up gets `turn` `[90, 0, 0]`
 
 Glasses are two rings at `[0.33, -0.03, 0.78]` (`both`: true, size `[0.52, 0.52, 0.05]`) and a small box between them. A sword is a long thin box, a small wide box and a stick, all on `right-hand`. Build things from three to six shapes, not thirty.
 
