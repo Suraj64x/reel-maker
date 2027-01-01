@@ -22,6 +22,8 @@ everyone else find out.
 | 35-40 | The quiet reply |
 | 40-45 | One last reveal that cuts back to the first frame |
 
+For 20 seconds keep four beats: the boast (0-4), the calm answer (4-8), the big try and the tiny action (8-13), the funny last line (13-20).
+
 Change the situation every six to eight seconds. If two beats give the same feeling, cut one.
 
 ## Lines
