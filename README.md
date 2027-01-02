@@ -240,6 +240,10 @@ It checks what's missing and asks before it installs anything.
 - 🐢 The final video takes a few minutes, and much longer without a graphics card.
 - 🦸 Make your own hero. The skill won't copy another creator's characters, scripts or music.
 
+## 🎮 More free skills
+
+[story-maker](https://github.com/Suraj64x/story-maker) makes "what if" cartoons with a narrator, 16 detailed places and your own hero, as a Short or a long video.
+
 ## 📄 License
 
 [MIT](LICENSE) © 2026 SMOWKiE. Use the skill, change it and share it, for free or for paid work. The reels you make with it are yours.
